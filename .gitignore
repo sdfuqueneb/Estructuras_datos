@@ -1,0 +1,4 @@
+.hypothesis/
+.kiro/
+.pytest_cache/
+__pycache__/
